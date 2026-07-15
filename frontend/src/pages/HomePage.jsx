@@ -8,7 +8,7 @@ import {
   ArrowForward, Shield, Speed, LocationOn, Notifications
 } from '@mui/icons-material';
 import { useNavigate } from 'react-router-dom';
-
+console.log(import.meta.env.VITE_GOOGLE_MAPS_API_KEY);
 // -------------------- Animations --------------------
 const fadeUp = keyframes`
   from { opacity: 0; transform: translateY(30px); }
