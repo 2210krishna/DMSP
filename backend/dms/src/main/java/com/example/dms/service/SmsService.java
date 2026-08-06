@@ -6,8 +6,7 @@ import org.springframework.stereotype.Service;
 public class SmsService {
 
     public void sendOtp(String phone, String otp) {
-        // ✅ Console only — no SMS API, no SSL errors
-        // Read OTP from Spring Boot terminal
+        
         System.out.println("========================================");
         System.out.println("🔐 OTP for " + phone + " → " + otp);
         System.out.println("========================================");

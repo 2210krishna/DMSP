@@ -100,7 +100,7 @@ public void createDefaultAdmin() {
         user.setOtp(otp);
         user.setOtpExpiry(LocalDateTime.now().plusMinutes(5));
         userRepository.save(user);
-        System.out.println("🔐 OTP for " + phone + " → " + otp);
+        // System.out.println("🔐 OTP for " + phone + " → " + otp);
         smsService.sendOtp(phone, otp);
         return "OTP sent successfully";
     }
